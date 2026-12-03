@@ -21,6 +21,9 @@ type Body = {
   email?: string
   company?: string
   message?: string
+  /** Where they came from, captured from the landing URL by Attribution.tsx.
+   *  Display only - never trusted, never used for anything but the email. */
+  source?: string
   /* Honeypot: a real person never fills this in - it is visually hidden. */
   website?: string
 }
@@ -55,6 +58,9 @@ export async function POST(req: Request) {
   const email = (b.email || '').trim().slice(0, 200)
   const company = (b.company || '').trim().slice(0, 160)
   const message = (b.message || '').trim().slice(0, 6000)
+  /* Attacker-controlled, so it is stripped to a safe charset and capped
+   * before it goes anywhere near an email body. */
+  const source = (b.source || '').replace(/[^\w.:/ -]/g, '').trim().slice(0, 80)
 
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
   if (name.length < 2 || !emailOk || message.length < 10) {
@@ -65,6 +71,7 @@ export async function POST(req: Request) {
     `Name:    ${name}`,
     `Email:   ${email}`,
     company ? `Company: ${company}` : null,
+    `Source:  ${source || 'direct / unknown'}`,
     '',
     message,
     '',

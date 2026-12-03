@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { readSource } from './Attribution'
 import { SITE } from '../lib/content'
 
 /* Posts to /api/contact, which sends the message server-side. Nothing opens
@@ -108,7 +109,7 @@ export default function ContactForm({ enabled: initialEnabled }: { enabled: bool
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, company, message, website }),
+        body: JSON.stringify({ name, email, company, message, website, source: readSource() }),
       })
       setState(res.ok ? 'sent' : 'error')
     } catch {

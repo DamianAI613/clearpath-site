@@ -6,7 +6,7 @@ import { CTA } from '../components/ui'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Damian Wroblewski - AI and automation engineer. Production AI tooling, machine-learning pipelines and workflow automation. Founder of ClearPath Automation LLC.',
+    'Damian Wroblewski - AI and automation engineer. Production AI tooling, machine-learning pipelines and workflow automation. Founder of ClearPath Automation.',
 }
 
 export default function AboutPage() {

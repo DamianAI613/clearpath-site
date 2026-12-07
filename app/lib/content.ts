@@ -8,7 +8,7 @@
 
 export const SITE = {
   name: 'ClearPath Automation',
-  legal: 'ClearPath Automation LLC',
+  legal: 'ClearPath Automation',
   domain: 'clearpathautomation.io',
   email: 'support@clearpathautomation.io',
   location: 'Carpentersville, IL',
@@ -792,7 +792,7 @@ export const DEMOS = [
 
 export const BIO = {
   name: 'Damian Wroblewski',
-  role: 'AI & automation engineer \u00b7 Founder, ClearPath Automation LLC',
+  role: 'AI & automation engineer \u00b7 Founder, ClearPath Automation',
   lede:
     'I build AI systems, machine-learning pipelines and automation, and I ship them to production.',
   paras: [
@@ -809,7 +809,7 @@ export const BIO = {
   ],
   history: [
     { years: '2026 - present', role: 'Founder, sole engineer - private in-house ML analytics platform', org: 'IronSight AI LLC' },
-    { years: '2025 - present', role: 'Founder - custom software, automation and AI agents', org: 'ClearPath Automation LLC' },
+    { years: '2025 - present', role: 'Founder - custom software, automation and AI agents', org: 'ClearPath Automation' },
     { years: '2025 - 2026', role: 'Founder, sole engineer - scheduling SaaS (retired)', org: 'BookIT' },
     { years: '2021 - present', role: 'Clinical pharmacist, prior authorization and clinical review - and builder of the team\u2019s internal AI tooling', org: `${EMPLOYER} (remote)` },
     { years: '2017 - 2021', role: 'Pharmacist - specialty, home infusion, mail order and retail', org: 'CVS Specialty, a national specialty pharmacy, GenRx, Jewel-Osco' },

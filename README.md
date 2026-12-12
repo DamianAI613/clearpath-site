@@ -34,6 +34,7 @@ from the CV rather than written per-page.
 | `/demos` | Video/screenshot walkthroughs |
 | `/about` | Bio, credentials, how-I-work, career history |
 | `/contact` | mailto + good-fit list |
+| `/privacy` | Privacy policy. Facts on it mirror how the contact form, Attribution and hosting actually work; update it if they change |
 
 ## Two content rules that are deliberate
 

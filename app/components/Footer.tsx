@@ -42,6 +42,7 @@ export default function Footer() {
                   ['/demos', 'Demos'],
                   ['/about', 'About'],
                   ['/contact', 'Contact'],
+                  ['/privacy', 'Privacy'],
                 ].map(([href, label]) => (
                   <Link key={href} href={href} style={{ fontSize: '0.82rem', color: 'var(--cp-dim)', textDecoration: 'none' }}>
                     {label}

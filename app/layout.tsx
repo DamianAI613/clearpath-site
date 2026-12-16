@@ -3,6 +3,7 @@ import './globals.css'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import Attribution from './components/Attribution'
+import Analytics from './components/Analytics'
 import { SITE } from './lib/content'
 
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <Analytics />
         <Attribution />
         <Nav />
         <main>{children}</main>

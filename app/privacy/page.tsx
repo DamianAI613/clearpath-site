@@ -9,10 +9,11 @@ export const metadata: Metadata = {
 /* Plain-language privacy policy. Facts here are tied to how the site actually
  * works: the contact form emails the inquiry to SITE.email via Resend, the
  * Attribution component keeps the landing source in sessionStorage only, and
- * there are no analytics or advertising scripts. Update this page if any of
+ * the only third-party script is the Google Ads tag in components/Analytics.tsx,
+ * which measures ad-driven contact form submissions. Update this page if any of
  * that changes. */
 
-const EFFECTIVE = 'December 12, 2026'
+const EFFECTIVE = 'December 16, 2026'
 
 type Section = { h: string; body: React.ReactNode }
 
@@ -33,7 +34,9 @@ const SECTIONS: Section[] = [
         <li>
           <strong>Basic technical data.</strong> The site&apos;s hosting provider processes standard
           request data, such as IP address and browser type, to serve and secure the site. The site
-          runs no analytics or advertising trackers and sets no cookies of its own.
+          also loads Google&apos;s advertising tag, which sets cookies and records when a visit that
+          began with one of my Google ads ends in a contact form submission. I use it to see whether
+          the ads bring in real inquiries. There is no other analytics on the site.
         </li>
       </ul>
     ),
@@ -44,8 +47,9 @@ const SECTIONS: Section[] = [
       <>
         <p className="cp-body">
           To reply to you, scope and deliver the work, send invoices, and keep records of past
-          projects. I don&apos;t sell, rent or trade personal information, and I don&apos;t use it for
-          third-party advertising.
+          projects. I don&apos;t sell, rent or trade personal information. The Google Ads tag is used
+          only to count which of my own ads lead to an inquiry; I don&apos;t build advertising
+          audiences from visitors and I don&apos;t retarget you elsewhere.
         </p>
       </>
     ),
@@ -55,7 +59,8 @@ const SECTIONS: Section[] = [
     body: (
       <p className="cp-body">
         Only the service providers I need to run the business, such as website hosting, email
-        delivery and payment processing, and only for those purposes. Questions typed into the
+        delivery, payment processing and Google Ads conversion measurement, and only for those
+        purposes. Questions typed into the
         demo tools on this site are processed by third-party AI and public research services to
         produce an answer, so please don&apos;t enter personal or patient information there. I will
         also disclose information where the law requires it.

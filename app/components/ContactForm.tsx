@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { readSource } from './Attribution'
+import { trackContactSubmission } from './Analytics'
 import { SITE } from '../lib/content'
 
 /* Posts to /api/contact, which sends the message server-side. Nothing opens
@@ -111,7 +112,14 @@ export default function ContactForm({ enabled: initialEnabled }: { enabled: bool
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name, email, company, message, website, source: readSource() }),
       })
-      setState(res.ok ? 'sent' : 'error')
+      if (res.ok) {
+        /* Only a real 2xx counts as a lead - a failed POST must never
+         * report a conversion to Google. */
+        trackContactSubmission()
+        setState('sent')
+      } else {
+        setState('error')
+      }
     } catch {
       setState('error')
     }

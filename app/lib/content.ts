@@ -180,7 +180,14 @@ export type Project = {
   short: string
   category: string
   group: 'Healthcare AI' | 'ML & Data' | 'Products & SaaS' | 'Automation'
-  status: 'In daily use' | 'In regular use' | 'Active' | 'Demoed' | 'Retired' | 'Private case study'
+  status:
+    | 'In daily use'
+    | 'In regular use'
+    | 'Active'
+    | 'Demoed'
+    | 'Retired'
+    | 'Concluded 2026'
+    | 'Private case study'
   featured: boolean
   tagline: string
   /** The one-paragraph version, used on cards and the work index. */
@@ -206,7 +213,7 @@ export const PROJECTS: Project[] = [
     short: 'OnePA Doc Alert',
     category: 'Clinical decision support',
     group: 'Healthcare AI',
-    status: 'In daily use',
+    status: 'Concluded 2026',
     featured: true,
     tagline: 'An always-on review companion for live prior-authorization cases. v1 through v6.2, 20+ releases.',
     summary:
@@ -234,7 +241,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     highlights: [
-      'v1 through v6.2, 20+ releases, in daily use by a ~60-pharmacist utilization-management team',
+      'v1 through v6.2, 20+ releases, deployed to a ~60-pharmacist utilization-management team',
       '~100,000 rows of criteria workbooks, indexed and resolved in seconds',
       'Attaches to the live platform via Playwright over the Chrome DevTools Protocol',
       'Nine distinct verdict states, each showing the signal that triggered it',
@@ -243,7 +250,7 @@ export const PROJECTS: Project[] = [
     ],
     tech: ['Python', 'Playwright', 'Chrome DevTools Protocol', 'openpyxl', 'PyInstaller', 'SharePoint'],
     note:
-      `Built inside ${EMPLOYER} and actively deployed, so it cannot be publicly demonstrated. De-identified throughout; no client data leaves the environment.`,
+      `Built inside ${EMPLOYER} and decommissioned in December 2026, so it cannot be publicly demonstrated. De-identified throughout; no client data left the environment.`,
   },
   {
     slug: 'pahub-helper',
@@ -251,7 +258,7 @@ export const PROJECTS: Project[] = [
     short: 'PAHub Helper',
     category: 'Clinical tooling',
     group: 'Healthcare AI',
-    status: 'In regular use',
+    status: 'Concluded 2026',
     featured: true,
     tagline: 'Three tools in one desktop app: DecisionFlow, QPath and PathLogic Mapper.',
     summary:
@@ -284,7 +291,7 @@ export const PROJECTS: Project[] = [
     tech: ['Python', 'tkinter', 'openpyxl', 'HTML/JS', 'Excel parsing'],
     video: '/ToolsVideoFinal.mp4',
     note:
-      `Actively deployed inside ${EMPLOYER_ENV} environment; the walkthrough shows the tools, not live case data.`,
+      `Deployed inside ${EMPLOYER_ENV} environment until December 2026; the walkthrough shows the tools, not live case data.`,
   },
   {
     slug: 'clinical-evidence-navigator',
@@ -337,7 +344,7 @@ export const PROJECTS: Project[] = [
     short: 'Bulk Automation',
     category: 'Enterprise RPA',
     group: 'Automation',
-    status: 'In regular use',
+    status: 'Concluded 2026',
     featured: false,
     tagline: 'Straight-through processing on a legacy platform with no API, and an audit trail.',
     summary:
@@ -368,7 +375,7 @@ export const PROJECTS: Project[] = [
       'Run weekly to monthly against batches, not continuously',
     ],
     tech: ['Python', 'Playwright', 'Chrome DevTools Protocol', 'CSV audit logging'],
-    note: 'Internal enterprise tool; not publicly demonstrable.',
+    note: 'Internal enterprise tool, decommissioned December 2026; not publicly demonstrable.',
   },
   {
     slug: 'ironsight-ai',
@@ -531,7 +538,7 @@ export const PROJECTS: Project[] = [
     short: 'Custom GPT Suite',
     category: 'AI agents',
     group: 'Healthcare AI',
-    status: 'Active',
+    status: 'Concluded 2026',
     featured: false,
     tagline: 'Ten-plus purpose-built assistants, each scoped to one real workflow.',
     summary:
@@ -549,7 +556,7 @@ export const PROJECTS: Project[] = [
       },
     ],
     highlights: [
-      '10+ production GPTs in active use',
+      '10+ production GPTs in production use through 2026',
       'Engineered system prompts with enforced brand-voice and policy constraints',
       'Curated knowledge bases plus API actions for outside reach',
       'Explicit escalation logic for out-of-scope cases',
@@ -680,14 +687,14 @@ export const PROJECTS: Project[] = [
  */
 
 export const CLINICAL = {
-  eyebrow: 'Flagship work',
+  eyebrow: 'Flagship work \u00b7 concluded December 2026',
   title: 'Eight production tools inside a large enterprise',
   lede:
-    'The largest body of work on this site. Eight AI and automation tools shipped in 2026 into a clinical utilization-management workflow \u2014 built, packaged, documented and supported through 20+ releases on the flagship alone.',
+    'The largest body of work on this site. Eight AI and automation tools shipped in 2026 into a clinical utilization-management workflow \u2014 built, packaged, documented and supported through 20+ releases on the flagship alone. The programme concluded in December 2026 and all eight tools were decommissioned.',
   loop:
     'Each one followed the same loop: observe the workflow, define the requirement and the measure, prototype in a week, validate against live cases with the people who would use it, harden it, document it, train the users, then iterate from their feedback.',
   usage:
-    'Reach differs by tool and is stated plainly rather than rounded up. OnePA Doc Alert is the only one deployed to the whole team \u2014 roughly 60 pharmacists use it daily. PAHub Helper and the bulk automation are used weekly to monthly, by me and a small group. The rest are single-operator or small-group tools.',
+    'Reach differed by tool and is stated plainly rather than rounded up. OnePA Doc Alert was the only one deployed to the whole team \u2014 roughly 60 pharmacists used it daily. PAHub Helper and the bulk automation were used weekly to monthly, by me and a small group. The rest were single-operator or small-group tools.',
   pillars: [
     {
       heading: 'Built from inside the workflow',

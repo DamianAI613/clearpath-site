@@ -91,9 +91,9 @@ export default function ClinicalFlagship() {
         </div>
 
         <p className="cp-note" style={{ marginTop: 26 }}>
-          These tools are actively deployed inside {EMPLOYER_ENV} environment, so they cannot be
-          fully demonstrated in public and the employer is not named here. De-identified
-          throughout; no client data leaves the environment.
+          These tools ran inside {EMPLOYER_ENV} environment and were decommissioned in December
+          2026, so they cannot be fully demonstrated in public and the employer is not named here.
+          De-identified throughout; no client data left the environment.
         </p>
       </div>
     </section>

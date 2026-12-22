@@ -16,8 +16,9 @@ export default function DemosPage() {
           <p className="cp-eyebrow">Demos</p>
           <h1 className="cp-h2" style={{ fontSize: '2.6rem' }}>See it in action</h1>
           <p className="cp-lede">
-            Real software, built end to end. Some of it is in daily use, some is retired, and one is
-            kept private &mdash; the walkthroughs are unchanged either way, and labelled honestly.
+            Real software, built end to end. Some of it is still running, some has been concluded or
+            retired, and one is kept private &mdash; the walkthroughs are unchanged either way, and
+            labelled honestly.
           </p>
         </div>
       </section>

@@ -29,9 +29,9 @@ export default function WorkPage() {
                 Eight production tools inside a Fortune 20 health company &rarr;
               </p>
               <p style={{ fontSize: '0.86rem', color: 'var(--cp-muted)', margin: 0, lineHeight: 1.65 }}>
-                The largest body of work here: AI and automation tooling shipped in 2026 for the
-                ~60-pharmacist utilization-management team I work on, plus the clinician side of an
-                enterprise AI review platform.
+                The largest body of work here: AI and automation tooling shipped in 2026 for a
+                ~60-pharmacist utilization-management team, concluded in December 2026, plus the
+                clinician side of an enterprise AI review platform.
               </p>
             </div>
           </Link>

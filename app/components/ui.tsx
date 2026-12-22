@@ -10,6 +10,7 @@ const TONE: Record<Project['status'], string> = {
   'Demoed': 'demo',
   'Private case study': 'private',
   'Retired': 'retired',
+  'Concluded 2026': 'retired',
 }
 
 export function StatusBadge({ status }: { status: Project['status'] }) {
